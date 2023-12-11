@@ -6,4 +6,4 @@ Go to:
 
 - [Blueprint Reference](https://github.com/CAD97/ButtplugUnreal/wiki/Blueprint-Reference)
 - C++ Reference (TODO: docs)
-- How to make docs (TODO: docs)
+- [Documentation How-To](https://github.com/CAD97/ButtplugUnreal/wiki/Documentation-How%E2%80%90To)
